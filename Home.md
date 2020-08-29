@@ -6,7 +6,7 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
 ---
 > **IMPORTANT COVID-19 INFORMATION** 
-> * Please read this plan for running the class in the age of COVID-19 ***before showing up in class***. It's important. 
+> * Please read this plan for running the class in the age of COVID-19 ***before showing up in class***. 
 >   - [Link to **IMPORTANT COVID-19 INFORMATION** here](https://nbviewer.jupyter.org/github/SocialComplexityLab/socialgraphs2020/blob/master/lectures/COVID-update-1.ipynb).
 
 ---
