@@ -11,7 +11,7 @@ The class is taught flipped classroom style, where the lecture and homework elem
 
 ---
 
-**Lectures**
+**Assignments**
 * Assignment 1 can be viewed **[here]**(). Due date, instructions for how to hand in, etc. can be viewed inside the assignment itself.
 
 **Lectures**
