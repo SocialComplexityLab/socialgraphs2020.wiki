@@ -44,7 +44,7 @@ The class is taught flipped classroom style, where the lecture and homework elem
 and Twitter](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0026752) 
   - ***Reading IV*** (*Optional*): Chapter 9 of the *Network Science Book*. 
 
-
-
+* **[Week 8: NLTK III, COVID-19 Comics](https://nbviewer.jupyter.org/github/socialcomplexitylab/socialgraphs2020/blob/master/lectures/Week8.ipynb?flush_cache=Ttrue)**. 
+  - ***Reading I***: Network Science Chapter 10.1, 10.2, 10.3
 
 
