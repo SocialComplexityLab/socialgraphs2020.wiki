@@ -45,6 +45,6 @@ and Twitter](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.00
   - ***Reading IV*** (*Optional*): Chapter 9 of the *Network Science Book*. 
 
 * **[Week 8: NLTK III, COVID-19 Comics](https://nbviewer.jupyter.org/github/socialcomplexitylab/socialgraphs2020/blob/master/lectures/Week8.ipynb?flush_cache=Ttrue)**. We've reached the end of the lectures. And it's a good one! We start by finishing up the work that focuses on understanding the communities via their content (using TF-IDF based word-clouds and sentiment analysis). Then we move on and study epidemic-spreading on the super-hero network in some brand new COVID-ear exercises.
-  - ***Reading I***: Network Science Chapter 10.1, 10.2, 10.3
+  - ***Reading***: *Network Science*, Chapter 10.1, 10.2. (This is all you have to read, but I recommend the rest of Chapter 10 if you're interested in epidemics and networks.)
 
 
